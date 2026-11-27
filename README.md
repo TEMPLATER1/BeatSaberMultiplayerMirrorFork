@@ -4,7 +4,7 @@
 </h1>
 
 
-*Hello, everyone! Beat Saber Multiplayer Mirror is probably my favorite mod in the game. I play multiplayer very often, and this mod is a real find for me! One evening, I wanted to speed up the update of my favorite mod, so I decided to take the initiative in development and make this fork to share with you the new version of the Multiplayer Mirror mod for the latest version of Beat Saber 1.42.x. Enjoy!*
+*Hello, everyone! Beat Saber Multiplayer Mirror is probably my favorite mod in the game. I play multiplayer very often, and this mod is a real find for me! One evening, I wanted to speed up the update of my favorite mod, so I decided to take the initiative in development and make this fork to share with you the new version of the Multiplayer Mirror mod for the latest version of Beat Saber 1.46.x. Enjoy!*
 
 # Many thanks to the mod creator Roy de Jong!
 [**⚙️The original developer**](https://github.com/roydejong/BeatSaberMultiplayerMirror)**
@@ -18,11 +18,11 @@ https://youtu.be/Y5_Ohm9hH_M
 
 The mod may also work on earlier versions of the libraries, but I have never tested it. I compiled it and adapted it for the latest libraries.
 
-Beat Saber: v1.42.0 or newer
+Beat Saber: v1.46.0 or newer
 BSIPA: v4.3.7 or newer
 SiraUtil: v3.3.1 or newer
 BeatSaberMarkupLanguage: v1.14.1 or newer
 
-### ✅ Works with Beat Saber 1.42.0+
+### ✅ Works with Beat Saber 1.46.0+
 
 Check the [releases page](https://github.com/TEMPLATER1/BeatSaberMultiplayerMirrorFork/releases/latest) for the latest compatibility information.
